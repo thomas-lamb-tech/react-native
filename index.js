@@ -22,11 +22,12 @@
 * SOFTWARE. 
 */
 
-import React, { Component } from 'react';
 import {
-  AppRegistry,
-  StyleSheet,
-  Text,
-  View
+  NativeModules, DeviceEventEmitter
 } from 'react-native';
+
+const KeyboardManager = NativeModules.ReactNativeKeyboardManager;
+
+module.exports = KeyboardManager;
+
 
